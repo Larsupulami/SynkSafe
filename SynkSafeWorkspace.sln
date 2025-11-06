@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SynkSafe", "SynkSafe\SynkSafe.csproj", "{60CA806E-5C5B-66F4-993A-A29D6F746502}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiBeispiel", "MauiBeispiel\MauiBeispiel.csproj", "{00A2FEA7-1E1E-01E7-31E0-736F910CC01D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60CA806E-5C5B-66F4-993A-A29D6F746502}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60CA806E-5C5B-66F4-993A-A29D6F746502}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60CA806E-5C5B-66F4-993A-A29D6F746502}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60CA806E-5C5B-66F4-993A-A29D6F746502}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00A2FEA7-1E1E-01E7-31E0-736F910CC01D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00A2FEA7-1E1E-01E7-31E0-736F910CC01D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00A2FEA7-1E1E-01E7-31E0-736F910CC01D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00A2FEA7-1E1E-01E7-31E0-736F910CC01D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {341F62A3-7D58-4E18-BFD8-94BE6F2E6966}
+	EndGlobalSection
+EndGlobal
